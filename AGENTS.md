@@ -7,9 +7,9 @@ privacy guidance and the difference between a missing listing and registration
 availability. Null prices remain offer-only.
 
 Keep HTTP/OpenAPI, MCP, the SDK and skills coordinated. A new public feature or
-changed behavior requires checking nikolay/liquidate, namegarage/sdk and this
-repository, updating every affected source, exact versioned install examples,
-release.json, a separate Developers changelog entry and an engineering Dev blog
+changed behavior requires checking the private website repository,
+namegarage/sdk and this repository, updating every affected source, exact
+versioned install examples, release.json, a separate Developers changelog entry and an engineering Dev blog
 post. Explain compatibility for any unchanged component version. The canonical
 website template and this SKILL.md must produce identical bytes. Run
 python3 tools/check_release.py and the central tools/check_public_release.py
